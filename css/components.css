@@ -1,0 +1,103 @@
+----- css/components.css -----
+/* Button variations */
+.btn-outline-dark {
+  border: 1px solid var(--color-black);
+  padding: 8px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+  display: inline-block;
+}
+
+.btn-outline-dark:hover {
+  background: var(--color-black);
+  color: var(--color-white);
+  border-color: var(--color-black);
+}
+
+/* Card Styles */
+.stat-card, .life-card, .testimonial, .transform-card {
+  background: var(--color-white);
+  border-radius: 12px;
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+
+.stat-card:hover, .life-card:hover, .testimonial:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Step Journey Component */
+.step {
+  text-align: center;
+  padding: var(--spacing-lg);
+  background: var(--color-off-white);
+  border-radius: 16px;
+  transition: transform var(--transition-normal);
+}
+
+.step-num {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  font-family: var(--font-secondary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.step h4 {
+  margin-bottom: var(--spacing-xs);
+}
+
+/* Chat Widget */
+.chat-widget {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--color-black);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: var(--shadow-lg);
+  transition: all var(--transition-normal);
+}
+
+.chat-widget:hover {
+  background: var(--color-gold);
+  transform: scale(1.02);
+}
+
+/* Form */
+.consultation-form form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.consultation-form input, .consultation-form select {
+  padding: 14px 18px;
+  border: 1px solid var(--color-gray-300);
+  border-radius: 8px;
+  font-size: var(--text-base);
+  transition: border var(--transition-fast);
+}
+
+.consultation-form input:focus, .consultation-form select:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+.form-message {
+  text-align: center;
+  margin-top: var(--spacing-sm);
+  font-size: var(--text-sm);
+}

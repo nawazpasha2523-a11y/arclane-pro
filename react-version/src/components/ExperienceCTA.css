@@ -1,0 +1,32 @@
+----- react-version/src/components/ExperienceCTA.css -----
+.experience-cta {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+  color: var(--color-white);
+}
+
+.experience-bg {
+  text-align: center;
+  max-width: 800px;
+}
+
+.experience-bg h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-secondary);
+}
+
+.experience-bg p {
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .experience-cta {
+    padding: 3rem 0;
+  }
+  .experience-bg h2 {
+    font-size: 1.75rem;
+  }
+}

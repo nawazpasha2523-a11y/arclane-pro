@@ -1,0 +1,84 @@
+----- react-version/src/components/Hero.css -----
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: url('https://placehold.co/1920x1080/111111/666?text=Luxury+Interior+Background') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 80px;
+  margin-top: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--color-white);
+  max-width: 800px;
+}
+
+.hero-badge {
+  font-family: var(--font-primary);
+  font-size: 0.875rem;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--color-gold);
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+}
+
+.hero-desc {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.global-advisor-tag {
+  font-size: 0.875rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.hero-note {
+  font-size: 1rem;
+  max-width: 600px;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.btn-hero {
+  background-color: var(--color-gold);
+  padding: 12px 32px;
+  font-size: 1rem;
+}
+
+.btn-hero:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-desc {
+    font-size: 1rem;
+  }
+}

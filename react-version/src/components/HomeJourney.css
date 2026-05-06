@@ -1,0 +1,54 @@
+----- react-version/src/components/HomeJourney.css -----
+.home-journey {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f8f8f8 0%, #ffffff 100%);
+}
+
+.journey-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.step {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--color-white);
+  border-radius: 16px;
+  transition: transform var(--transition-normal);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.step-num {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  font-family: var(--font-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.step h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.step p {
+  font-size: 0.875rem;
+  color: var(--color-gray-600);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .home-journey {
+    padding: 3rem 0;
+  }
+  .journey-steps {
+    grid-template-columns: 1fr;
+  }
+}

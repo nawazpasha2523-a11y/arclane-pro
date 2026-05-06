@@ -1,0 +1,52 @@
+----- react-version/src/components/LifeDesign.css -----
+.lifedesign {
+  padding: 5rem 0;
+  background: var(--color-white);
+}
+
+.lifedesign-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.life-card {
+  text-align: center;
+  padding: 2rem;
+  background: var(--color-off-white);
+  border-radius: 16px;
+  transition: all var(--transition-normal);
+}
+
+.life-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.life-icon {
+  font-size: 2.5rem;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+}
+
+.life-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  font-family: var(--font-secondary);
+}
+
+.life-card p {
+  color: var(--color-gray-600);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .lifedesign {
+    padding: 3rem 0;
+  }
+  .lifedesign-grid {
+    grid-template-columns: 1fr;
+  }
+}

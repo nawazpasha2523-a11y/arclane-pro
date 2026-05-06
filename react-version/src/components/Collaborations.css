@@ -1,0 +1,37 @@
+----- react-version/src/components/Collaborations.css -----
+.collaborations {
+  padding: 5rem 0;
+  background: var(--color-white);
+}
+
+.collab-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  align-items: center;
+}
+
+.collab-logo {
+  flex-shrink: 0;
+}
+
+.collab-logo img {
+  height: 50px;
+  width: auto;
+  opacity: 0.7;
+  transition: opacity var(--transition-normal);
+}
+
+.collab-logo img:hover {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .collaborations {
+    padding: 3rem 0;
+  }
+  .collab-logo img {
+    height: 35px;
+  }
+}

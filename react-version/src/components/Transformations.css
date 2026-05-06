@@ -1,0 +1,83 @@
+----- react-version/src/components/Transformations.css -----
+.transformations {
+  padding: 5rem 0;
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.transformations .section-title-center,
+.transformations .subhead-center {
+  color: var(--color-white);
+}
+
+.transform-swiper {
+  padding: 2rem 0;
+}
+
+.transform-card {
+  background: var(--color-gray-800);
+  padding: 1.5rem;
+  border-radius: 20px;
+  transition: transform var(--transition-normal);
+}
+
+.transform-card:hover {
+  transform: translateY(-5px);
+}
+
+.before-after-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.before-after-label span:first-child {
+  color: var(--color-gray-400);
+}
+
+.before-after-label span:last-child {
+  color: var(--color-gold);
+}
+
+.ba-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ba-images img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.client-info {
+  font-size: 0.875rem;
+  color: var(--color-gray-400);
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Swiper pagination custom styles */
+.transformations .swiper-pagination-bullet {
+  background: var(--color-gray-500);
+}
+
+.transformations .swiper-pagination-bullet-active {
+  background: var(--color-gold);
+}
+
+@media (max-width: 768px) {
+  .transformations {
+    padding: 3rem 0;
+  }
+  .ba-images {
+    grid-template-columns: 1fr;
+  }
+  .ba-images img {
+    height: 180px;
+  }
+}

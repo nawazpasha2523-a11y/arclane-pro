@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact - Arclane</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+
+<body>
+
+<section class="services">
+  <h2>Get a Free Quote</h2>
+
+  <form id="leadForm">
+    <input type="text" placeholder="Name" required><br><br>
+    <input type="tel" placeholder="Phone" required><br><br>
+    <input type="text" placeholder="Location"><br><br>
+
+    <select>
+      <option>Construction</option>
+      <option>Interior</option>
+      <option>Exterior</option>
+    </select><br><br>
+
+    <button type="submit" class="btn">Submit</button>
+  </form>
+
+</section>
+
+<script>
+document.getElementById("leadForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  alert("Request submitted! We'll contact you soon.");
+});
+</script>
+
+</body>
+</html>

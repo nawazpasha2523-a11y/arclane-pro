@@ -1,0 +1,39 @@
+----- react-version/src/components/MediaCoverage.css -----
+.media-coverage {
+  padding: 5rem 0;
+  background: var(--color-white);
+}
+
+.media-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.media-logo {
+  flex-shrink: 0;
+}
+
+.media-logo img {
+  height: 40px;
+  width: auto;
+  opacity: 0.6;
+  transition: opacity var(--transition-normal);
+  filter: grayscale(100%);
+}
+
+.media-logo img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+@media (max-width: 768px) {
+  .media-coverage {
+    padding: 3rem 0;
+  }
+  .media-logo img {
+    height: 30px;
+  }
+}

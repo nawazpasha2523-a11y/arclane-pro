@@ -1,0 +1,67 @@
+----- react-version/src/components/ConsultationForm.css -----
+.consultation-form {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+}
+
+.consultation-form h2,
+.consultation-form p {
+  text-align: center;
+}
+
+.consultation-form p {
+  margin-bottom: 2rem;
+  color: var(--color-gray-600);
+}
+
+.consultation-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.consultation-form input,
+.consultation-form select {
+  padding: 14px 18px;
+  border: 1px solid var(--color-gray-300);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border var(--transition-fast);
+}
+
+.consultation-form input:focus,
+.consultation-form select:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+.form-message {
+  text-align: center;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.form-message.success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.form-message.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.form-message.info {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+@media (max-width: 768px) {
+  .consultation-form {
+    padding: 3rem 0;
+  }
+}

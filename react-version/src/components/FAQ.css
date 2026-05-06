@@ -1,0 +1,68 @@
+----- react-version/src/components/FAQ.css -----
+.faq {
+  padding: 5rem 0;
+  background: var(--color-off-white);
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--color-white);
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 1.25rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  background: var(--color-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.faq-question:hover {
+  background: var(--color-gray-100);
+}
+
+.faq-question i {
+  transition: transform var(--transition-fast);
+  color: var(--color-gold);
+}
+
+.faq-item.active .faq-question {
+  background: var(--color-gray-100);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-normal);
+  padding: 0 1.25rem;
+  color: var(--color-gray-600);
+  line-height: 1.6;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 300px;
+  padding: 0 1.25rem 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .faq {
+    padding: 3rem 0;
+  }
+  .faq-question {
+    font-size: 1rem;
+  }
+}
